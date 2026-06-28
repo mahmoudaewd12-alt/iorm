@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aurum — An unparalleled fine dining experience where culinary artistry meets luxury ambiance." />
+  <meta name="keywords" content="luxury restaurant, fine dining, premium food, reservation" />
+  <title>AURUM — Fine Dining & Culinary Arts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">AURUM</div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">AURUM</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">Our Story</a></li>
+      <li><a href="#menu" class="nav-link">Menu</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#reviews" class="nav-link">Reviews</a></li>
+      <li><a href="#reservation" class="nav-link">Reserve</a></li>
+    </ul>
+    <button class="nav-reserve-btn" onclick="document.getElementById('reservation').scrollIntoView({behavior:'smooth'})">Reserve a Table</button>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Est. 2018 · Dubai, UAE</p>
+      <h1 class="hero-title reveal">Where Taste<br/><em>Becomes Art</em></h1>
+      <p class="hero-subtitle reveal">An unparalleled journey through flavors, crafted by masters<br/>for those who demand nothing but the extraordinary.</p>
+      <div class="hero-cta reveal">
+        <a href="#menu" class="btn-gold">Explore Menu</a>
+        <a href="#reservation" class="btn-outline">Reserve Tonight</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== STATS BAR ========== -->
+  <section class="stats-bar">
+    <div class="stat reveal"><span class="stat-num">12+</span><span class="stat-label">Michelin Awards</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat reveal"><span class="stat-num">98%</span><span class="stat-label">Guest Satisfaction</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat reveal"><span class="stat-num">200+</span><span class="stat-label">Curated Dishes</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat reveal"><span class="stat-num">6</span><span class="stat-label">Years of Excellence</span></div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="about">
+    <div class="about-grid">
+      <div class="about-images reveal">
+        <div class="about-img-main" style="background:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800') center/cover"></div>
+        <div class="about-img-accent" style="background:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?w=400') center/cover"></div>
+        <div class="about-years-badge">
+          <span class="badge-num">6</span>
+          <span class="badge-text">Years of Culinary Excellence</span>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <p class="section-eyebrow">Our Philosophy</p>
+        <h2 class="section-title">A Story Written<br/><em>in Every Bite</em></h2>
+        <div class="gold-divider"></div>
+        <p class="about-text">Born from a singular vision — that dining should be a transformative experience — AURUM was founded by Chef Elias Marchetti in 2018. Every plate is an act of devotion; every ingredient, a deliberate choice sourced from the world's finest producers.</p>
+        <p class="about-text">We believe luxury is not merely in the decor, but in the silent language of exceptional craftsmanship. From the first amuse-bouche to the final petit four, your evening at AURUM is composed like a symphony.</p>
+        <div class="about-signature">
+          <div class="signature-text">Elias Marchetti</div>
+          <div class="signature-title">Executive Chef & Founder</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU ========== -->
+  <section id="menu" class="menu-section">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Culinary Artistry</p>
+      <h2 class="section-title">The Menu</h2>
+      <div class="gold-divider center"></div>
+    </div>
+
+    <!-- Category Tabs -->
+    <div class="menu-tabs reveal">
+      <button class="tab-btn active" data-category="hot-drinks">
+        <i class="fa-solid fa-mug-hot"></i> Hot Drinks
+      </button>
+      <button class="tab-btn" data-category="cold-drinks">
+        <i class="fa-solid fa-glass-water"></i> Cold Drinks
+      </button>
+      <button class="tab-btn" data-category="main-meals">
+        <i class="fa-solid fa-utensils"></i> Main Meals
+      </button>
+      <button class="tab-btn" data-category="desserts">
+        <i class="fa-solid fa-cake-candles"></i> Desserts
+      </button>
+      <button class="tab-btn" data-category="offers">
+        <i class="fa-solid fa-tag"></i> Offers
+      </button>
+    </div>
+
+    <!-- Dynamic Product Containers -->
+    <!-- 
+      ============================================================
+      GOOGLE SHEETS INTEGRATION POINT
+      Each container below is populated by renderProducts() in script.js
+      When you connect Google Sheets API, call renderProducts(data, "container-id")
+      ============================================================
+    -->
+    <div class="menu-panels">
+      <div class="menu-panel active" id="panel-hot-drinks">
+        <div class="products-grid" id="hot-drinks-container">
+          <!-- Products rendered by renderProducts() from Google Sheets data -->
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="panel-cold-drinks">
+        <div class="products-grid" id="cold-drinks-container">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="panel-main-meals">
+        <div class="products-grid" id="main-meals-container">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="panel-desserts">
+        <div class="products-grid" id="desserts-container">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="panel-offers">
+        <div class="products-grid" id="offers-container">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cart Summary -->
+    <div class="cart-summary" id="cartSummary">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <span id="cartCount">0</span> items · 
+      <strong id="cartTotal">0</strong> EGP
+      <button class="btn-gold small" id="viewCartBtn">View Order</button>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY ========== -->
+  <section id="gallery" class="gallery-section">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Visual Feast</p>
+      <h2 class="section-title">The Gallery</h2>
+      <div class="gold-divider center"></div>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item tall" style="background:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800') center/cover"></div>
+      <div class="gallery-item" style="background:url('https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600') center/cover"></div>
+      <div class="gallery-item" style="background:url('https://images.unsplash.com/photo-1551218808-94e220e084d2?w=600') center/cover"></div>
+      <div class="gallery-item wide" style="background:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800') center/cover"></div>
+      <div class="gallery-item" style="background:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600') center/cover"></div>
+      <div class="gallery-item" style="background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600') center/cover"></div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS ========== -->
+  <section id="reviews" class="reviews-section">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Guest Voices</p>
+      <h2 class="section-title">Testimonials</h2>
+      <div class="gold-divider center"></div>
+    </div>
+    <div class="reviews-carousel reveal">
+      <div class="review-card">
+        <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="review-text">"AURUM transcends dining — it is an orchestrated emotion. Every course was a revelation. I have dined across four continents and nothing compares to the intentionality here."</p>
+        <div class="review-author">
+          <div class="review-avatar">JM</div>
+          <div><strong>James Moreau</strong><span>Food Critic, Bon Appétit</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="review-text">"The wagyu was simply otherworldly — impossibly tender, perfectly rested. The sommelier's pairing was inspired. AURUM has earned a permanent place in my heart."</p>
+        <div class="review-author">
+          <div class="review-avatar">SA</div>
+          <div><strong>Sofia Al-Rashid</strong><span>Luxury Travel Blogger</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+        <p class="review-text">"We celebrated our anniversary here and it became the most memorable evening of our lives. The attention to detail — from the plating to the candlelight — was extraordinary."</p>
+        <div class="review-author">
+          <div class="review-avatar">LP</div>
+          <div><strong>Luca & Priya</strong><span>Verified Guests</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESERVATION ========== -->
+  <section id="reservation" class="reservation-section">
+    <div class="reservation-inner">
+      <div class="reservation-content reveal">
+        <p class="section-eyebrow light">Begin Your Journey</p>
+        <h2 class="section-title">Reserve Your<br/><em>Evening</em></h2>
+        <div class="gold-divider"></div>
+        <p class="res-desc">Secure your table at AURUM and allow us to craft an unforgettable evening tailored to your desires. Tables are limited to preserve an intimate atmosphere.</p>
+        <div class="res-info">
+          <div class="res-info-item"><i class="fa-regular fa-clock"></i><span>Open Daily · 6PM – 12AM</span></div>
+          <div class="res-info-item"><i class="fa-solid fa-location-dot"></i><span>Downtown Dubai, UAE</span></div>
+          <div class="res-info-item"><i class="fa-solid fa-phone"></i><span>+971 4 000 0000</span></div>
+        </div>
+      </div>
+      <div class="reservation-form reveal">
+        <form class="res-form" id="reservationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+971 ..." required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Date</label>
+              <input type="date" required />
+            </div>
+            <div class="form-group">
+              <label>Time</label>
+              <select required>
+                <option value="">Select time</option>
+                <option>6:00 PM</option><option>6:30 PM</option>
+                <option>7:00 PM</option><option>7:30 PM</option>
+                <option>8:00 PM</option><option>8:30 PM</option>
+                <option>9:00 PM</option><option>9:30 PM</option>
+                <option>10:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Number of Guests</label>
+            <select required>
+              <option value="">Select guests</option>
+              <option>1 Guest</option><option>2 Guests</option>
+              <option>3 Guests</option><option>4 Guests</option>
+              <option>5 Guests</option><option>6+ Guests (Private)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Special Requests</label>
+            <textarea placeholder="Dietary preferences, celebrations, allergies..."></textarea>
+          </div>
+          <button type="submit" class="btn-gold full">Confirm Reservation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">AURUM</div>
+        <p>Where taste becomes art.<br/>An unparalleled fine dining experience.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Navigate</h4>
+        <a href="#home">Home</a>
+        <a href="#about">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#reservation">Reserve</a>
+      </div>
+      <div class="footer-links">
+        <h4>Hours</h4>
+        <span>Monday – Thursday</span>
+        <span>6:00 PM – 11:00 PM</span>
+        <span>Friday – Saturday</span>
+        <span>6:00 PM – 12:00 AM</span>
+        <span>Sunday</span>
+        <span>7:00 PM – 10:30 PM</span>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Join the Inner Circle</h4>
+        <p>Receive exclusive events and seasonal menu previews.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="your@email.com" />
+          <button class="btn-gold small">Join</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AURUM Fine Dining. All rights reserved.</span>
+      <span>Crafted with <i class="fa-solid fa-heart" style="color:var(--gold)"></i> for the extraordinary.</span>
+    </div>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div class="cart-modal" id="cartModal">
+    <div class="cart-modal-inner">
+      <div class="cart-modal-header">
+        <h3>Your Order</h3>
+        <button id="closeCart"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-modal-footer">
+        <div class="cart-total-row">
+          <span>Total</span>
+          <strong id="cartModalTotal">0 EGP</strong>
+        </div>
+        <button class="btn-gold full">Proceed to Checkout</button>
+      </div>
+    </div>
+  </div>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
